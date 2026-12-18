@@ -134,7 +134,6 @@ header {
 /* Nav container padding */
 nav {
   padding-top: 7px;
-  padding-left: 35px;
 }
 
 /* Brand logo - large bold text with shadow */
@@ -897,4 +896,648 @@ footer {
   border-radius: 50%;
   background-color: white;
   border: 2px solid black;
+}
+
+@media (max-width: 1024px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  nav {
+    padding: 8px 20px;
+  }
+
+  #hero-section {
+    padding: 120px 5% 60px;
+    gap: 2.5rem;
+  }
+
+  #hero-donut-image {
+    width: min(24rem, 75vw);
+    min-height: auto;
+  }
+
+  .heart {
+    left: -20px;
+  }
+
+  .star {
+    right: -20px;
+  }
+
+  #garden-header {
+    margin: 0 2rem;
+    padding: 1.5rem;
+  }
+
+  #garden-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 0 1.5rem;
+  }
+
+  #bestseller-card {
+    width: 100%;
+    max-width: 35rem;
+    height: auto;
+    min-height: 20rem;
+    box-sizing: border-box;
+  }
+
+  #garden-right-column {
+    width: 100%;
+    max-width: 35rem;
+    margin: 0;
+    align-items: center;
+  }
+
+  #small-cards-row {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  #glaze-maze-card,
+  #sky-dust-card {
+    width: calc(50% - 0.5rem);
+    box-sizing: border-box;
+  }
+
+  #choco-loco-card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  #menu {
+    padding: 2rem 1.5rem;
+    box-sizing: border-box;
+    min-height: auto;
+  }
+
+  #menu-info p br {
+    display: none;
+  }
+
+  #menu-items {
+    width: 100%;
+    max-width: 64rem;
+    gap: 1.25rem;
+  }
+
+  .menu-card {
+    box-sizing: border-box;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  #reserve {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  #reserve-full-card {
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem 1.5rem;
+  }
+
+  .reserve-left-card {
+    width: 100%;
+    max-width: 35rem;
+    height: auto;
+  }
+
+  .reserve-card {
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+  }
+
+  #reserve-right-card {
+    width: 100%;
+    max-width: 35rem;
+    height: auto;
+    box-sizing: border-box;
+  }
+
+  #reserve-right-card form {
+    width: 100%;
+  }
+
+  #right-card-inner1,
+  #reserve-right-card .input-group {
+    width: 100%;
+  }
+
+  input,
+  select,
+  textarea {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  #two-inputs {
+    width: 100%;
+    gap: 1rem;
+  }
+
+  #two-inputs > div {
+    flex: 1;
+    width: 100%;
+  }
+
+  #Time-Slot {
+    height: 3rem;
+  }
+
+  #reserve-btn-box {
+    height: auto;
+  }
+
+  #reserve-btn {
+    width: 100%;
+    max-width: 100%;
+    height: 3.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  #hero-description br,
+  #garden-title-wrapper p br,
+  #left-card-inner1 p br,
+  .reserve-card p br {
+    display: none;
+  }
+
+  header {
+    padding-bottom: 10px;
+  }
+
+  nav {
+    padding: 8px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-between;
+  }
+
+  #navbar-logo {
+    font-size: 1.35rem;
+  }
+
+  #nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 16px;
+    padding-top: 4px;
+  }
+
+  #nav-links a {
+    font-size: 0.9rem;
+  }
+
+  #nav-btn {
+    width: auto;
+    padding: 8px 14px;
+    font-size: 0.8rem;
+    max-height: none;
+  }
+
+  #hero-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 130px 1.25rem 3rem;
+    gap: 2.5rem;
+  }
+
+  #hero-content {
+    align-items: center;
+  }
+
+  #new-flavors-badge {
+    width: auto;
+    max-height: none;
+    padding: 6px 14px;
+  }
+
+  #new-flavors-text {
+    font-size: 0.8rem;
+  }
+
+  #hero-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  #shop-magic-btn,
+  #view-menu-btn {
+    width: auto;
+    min-width: 120px;
+    padding: 10px 18px;
+    max-height: none;
+    font-size: 0.9rem;
+  }
+
+  #hero-image-wrapper {
+    width: min(17rem, 75vw);
+    height: min(17rem, 75vw);
+    min-height: unset;
+  }
+
+  #hero-donut-image {
+    width: min(20rem, 80vw);
+    min-height: unset;
+  }
+
+  .heart {
+    left: -10px;
+    top: 75%;
+  }
+
+  .star {
+    right: -10px;
+    top: 10%;
+  }
+
+  #garden-header {
+    margin: 0;
+    padding: 2rem 1.25rem 1.5rem;
+    text-align: center;
+  }
+
+  #garden-title-wrapper {
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  #browse-flavors-btn {
+    width: auto;
+    padding: 10px 16px;
+    font-size: 0.9rem;
+  }
+
+  #garden-cards {
+    padding: 0 1.25rem;
+    gap: 1.5rem;
+  }
+
+  #bestseller-card {
+    padding: 1.5rem;
+    border-radius: 2rem;
+    gap: 1rem;
+    height: auto;
+  }
+
+  #bestseller-badge {
+    width: auto;
+    max-height: none;
+    font-size: 0.75rem;
+  }
+
+  #bestseller-donut-image {
+    max-width: 60%;
+  }
+
+  #small-cards-row {
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  #glaze-maze-card,
+  #sky-dust-card {
+    width: 100%;
+    min-height: auto;
+  }
+
+  #flavor-tag {
+    width: auto;
+    padding: 4px 12px;
+    font-size: 0.8rem;
+  }
+
+  #choco-loco-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.5rem;
+  }
+
+  #choco-loco-info {
+    align-items: center;
+  }
+
+  #order-now-btn {
+    width: auto;
+    font-size: 0.9rem;
+  }
+
+  #menu {
+    margin-top: 2rem;
+    padding: 2rem 1.25rem;
+  }
+
+  #menu-heading {
+    padding: 0.75rem 1.25rem;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  #menu-heading h1 {
+    font-size: 1.35rem;
+    text-align: center;
+  }
+
+  #menu-items {
+    grid-template-columns: 1fr;
+  }
+
+  #item-heading1 {
+    order: 1;
+  }
+
+  #item1 {
+    order: 2;
+  }
+
+  #item3 {
+    order: 3;
+  }
+
+  #item-heading2 {
+    order: 4;
+    margin-top: 1rem;
+  }
+
+  #item2 {
+    order: 5;
+  }
+
+  #item4 {
+    order: 6;
+  }
+
+  .menu-card {
+    flex-direction: column;
+    text-align: center;
+    max-width: 100%;
+    padding: 1.5rem;
+  }
+
+  .menu-card-info {
+    width: 100%;
+    align-items: center;
+  }
+
+  .menu-card-info > .flex-between {
+    width: 100%;
+  }
+
+  .menu-card-button {
+    width: auto;
+    font-size: 0.9rem;
+  }
+
+  #reserve {
+    min-height: auto;
+  }
+
+  #reserve-full-card {
+    padding: 2.5rem 1.25rem;
+    gap: 2rem;
+  }
+
+  .reserve-left-card {
+    align-items: center;
+    text-align: center;
+  }
+
+  .reserve-card {
+    flex-direction: row;
+    text-align: left;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  #reserve-right-card {
+    padding: 1.5rem;
+    gap: 1rem;
+  }
+
+  #two-inputs {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 0.9rem;
+  }
+
+  #reserve-btn {
+    font-size: 1rem;
+  }
+
+  footer {
+    height: auto;
+  }
+
+  #footer {
+    height: auto;
+    padding: 1.5rem 1.25rem;
+    gap: 1rem;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  #footer-left {
+    align-items: center;
+  }
+
+  #footer-center {
+    justify-content: center;
+    gap: 1.25rem;
+  }
+
+  #footer-right {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  #navbar-logo {
+    font-size: 1.2rem;
+  }
+
+  #nav-links {
+    gap: 12px;
+  }
+
+  #nav-links a {
+    font-size: 0.85rem;
+  }
+
+  #hero-section {
+    padding-top: 140px;
+  }
+
+  h1 {
+    font-size: 1.65rem;
+  }
+
+  #menu-heading {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .reserve-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+#party-size,
+#party-size::picker(select) {
+  appearance: base-select;
+}
+
+#party-size {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: max-content;
+  min-width: 10rem;
+  gap: 0.5rem;
+  padding: 0 1rem;
+  background-color: #fff;
+  white-space: nowrap;
+}
+
+#party-size::picker-icon {
+  color: #811d57;
+  transition: transform 0.2s ease;
+}
+
+#party-size:open::picker-icon {
+  transform: rotate(180deg);
+}
+
+#party-size::picker(select) {
+  width: anchor-size(width);
+  min-width: max-content;
+  border-radius: 20px;
+  border: 3px solid black;
+  background: #fff9ec;
+  padding: 6px;
+  margin-top: 6px;
+  box-shadow: 5px 5px 0px black;
+}
+
+#party-size option {
+  border-radius: 14px;
+  padding: 10px 14px;
+  margin: 2px 0;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+#party-size option::checkmark {
+  display: none;
+}
+
+#party-size option:hover {
+  background-color: var(--secondary);
+  color: #000;
+}
+
+#party-size option:checked {
+  background-color: var(--primary);
+  color: #000;
+  font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+  #party-size {
+    width: 100%;
+  }
+}
+
+#reserve-right-card {
+  height: auto;
+  min-height: 28rem;
+}
+
+#reserve-right-card form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  width: 100%;
+}
+
+#reserve-right-card form br {
+  display: none;
+}
+
+#nav-links a {
+  display: inline-block;
+  padding-bottom: 4px;
+  border-bottom: 3px solid transparent;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#nav-links a:active {
+  color: var(--primary-second);
+  border-bottom-color: var(--secondary);
+}
+
+@media (max-width: 1024px) {
+  #navbar {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 8px 20px;
+    justify-content: space-between;
+  }
+
+  #hero-section,
+  #garden-section,
+  #menu,
+  #reserve {
+    scroll-margin-top: 80px;
+  }
+}
+
+@media (max-width: 768px) {
+  #navbar {
+    padding: 8px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-between;
+  }
+
+  #nav-links {
+    flex-wrap: wrap;
+    padding: 4px 0;
+  }
+
+  #hero-section,
+  #garden-section,
+  #menu,
+  #reserve {
+    scroll-margin-top: 115px;
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  #nav-links a:hover {
+    color: #afab9f;
+    border-bottom-color: transparent;
+  }
+
+  #nav-links a.active,
+  #nav-links a.active:hover {
+    color: var(--primary-second);
+    border-bottom-color: var(--secondary);
+  }
 }

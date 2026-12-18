@@ -708,7 +708,7 @@ select {
 /* Party size dropdown option styling */
 #party-size option {
   font-family: "Quicksand", sans-serif;
-  font-size: 1rem;
+  font-size: 0.8rem;
   color: #811d57;
   background: #fff9ec;
 }
